@@ -1,5 +1,7 @@
 # OpenAPI to MCP Schema Optimizer & Token Bloat Minifier (`flyinghippo/openapi-mcp-optimizer`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xiaomo945-openapi-mcp-optimizer-4dec14fd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xiaomo945-openapi-mcp-optimizer-4dec14fd)
+
 Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for Cursor, Claude Code, and n8n engineers. Eliminates the `60,000–80,000` context-window token tax caused by bloated unoptimized OpenAPI 3.0/3.1 Swagger schemas.
 
 ## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
