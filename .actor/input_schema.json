@@ -1,0 +1,63 @@
+{
+  "title": "OpenAPI to MCP Schema Optimizer Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Optimization Mode",
+      "type": "string",
+      "editor": "select",
+      "description": "Select deterministic optimization workflow or batch_all.",
+      "enum": ["minify-openapi", "diff-schema", "generate-mcp-manifest", "batch_all"],
+      "default": "minify-openapi"
+    },
+    "openApiUrl": {
+      "title": "Public OpenAPI 3.x HTTPS URL (Optional)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Optional public https:// URL to an OpenAPI 3.0/3.1 JSON or YAML file (private/loopback hosts blocked)."
+    },
+    "openApiRaw": {
+      "title": "Raw OpenAPI 3.x JSON or YAML (Optional)",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Paste raw OpenAPI 3.0/3.1 JSON or YAML spec directly (zero external fetch needed)."
+    },
+    "baseOpenApiRaw": {
+      "title": "Baseline OpenAPI JSON/YAML for Diff (Optional)",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Previous version of OpenAPI JSON/YAML used by diff-schema mode to calculate token growth."
+    },
+    "includeOperations": {
+      "title": "Operations Filter List (Optional)",
+      "type": "array",
+      "editor": "json",
+      "description": "Optional list of operations to keep, e.g. [\"GET /v1/orders\", \"POST /v1/audit\"].",
+      "default": []
+    },
+    "stripExamplesAndLongDocs": {
+      "title": "Strip Examples, Vendor Extensions & Long Docs",
+      "type": "boolean",
+      "editor": "checkbox",
+      "description": "Remove example/examples/x-*/externalDocs and compact verbose descriptions to minimize per-turn context tokens.",
+      "default": true
+    },
+    "maxTokensPerTool": {
+      "title": "Max Estimated Tokens Per MCP Tool",
+      "type": "integer",
+      "editor": "number",
+      "description": "Threshold above which a tool triggers a token-bloat warning.",
+      "minimum": 50,
+      "maximum": 2000,
+      "default": 250
+    },
+    "serverName": {
+      "title": "MCP Server Key Name (for generate-mcp-manifest)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Server identifier emitted in generated mcpServers JSON config.",
+      "default": "optimized-api-mcp"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "openapi-mcp-optimizer",
+  "version": "1.0.0",
+  "description": "Zero-Playwright Apify Pay-Per-Event (PPE) & MCP Server for compressing bloated OpenAPI 3.0/3.1 JSON/YAML specs into minimal MCP tool schemas to save 60k-80k context tokens.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://tryouraitools.com/kit/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/openapi-mcp-optimizer.git"
+  },
+  "scripts": {
+    "test": "node --test tests/test_actor.mjs",
+    "start": "node src/main.mjs",
+    "start:mcp-stdio": "node src/main.mjs --mcp-stdio"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "optionalDependencies": {
+    "apify": "^3.2.6"
+  },
+  "keywords": [
+    "apify-actor",
+    "mcp-server",
+    "pay-per-event",
+    "openapi-to-mcp",
+    "swagger-mcp",
+    "cursor-mcp",
+    "claude-code",
+    "token-optimization"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

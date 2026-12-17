@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "OpenAPI MCP Optimizer Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Optimization Results Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

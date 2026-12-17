@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "name": "openapi-mcp-optimizer",
+  "title": "OpenAPI to MCP Schema Optimizer & Token Bloat Minifier (MCP Server)",
+  "description": "Zero-Playwright Pay-Per-Event & MCP-ready B2B optimizer for Cursor, Claude Code, and n8n developers: dereferences and minifies bloated OpenAPI 3.0/3.1 JSON/YAML specs into lean MCP tool schemas to slash 60k-80k context token taxes.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "payPerEvent": "./pay_per_event.json",
+  "mcpReady": true,
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 180
+  },
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "OpenAPI MCP Optimization Results",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["mode", "ok", "operationsCount", "rawEstimatedTokens", "minifiedEstimatedTokens", "tokenReductionPct", "warnings"]
+          }
+        }
+      }
+    }
+  }
+}

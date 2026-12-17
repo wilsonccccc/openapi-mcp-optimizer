@@ -1,0 +1,26 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor run or MCP session startup",
+      "eventDescription": "Charged once per Actor execution or MCP server initialization.",
+      "eventPriceUsd": 0.0005
+    },
+    "openapi-minify": {
+      "eventTitle": "OpenAPI 3.x to Minimal MCP Schema",
+      "eventDescription": "Parses and dereferences an OpenAPI JSON/YAML spec, strips bloat/examples, and outputs lean MCP tool schemas with token reduction stats.",
+      "eventPriceUsd": 0.004
+    },
+    "mcp-bloat-diff": {
+      "eventTitle": "CI/CD MCP Schema Token Bloat Diff",
+      "eventDescription": "Compares baseline vs candidate OpenAPI/MCP specs to flag per-turn context token growth and oversized tool schemas.",
+      "eventPriceUsd": 0.003
+    },
+    "generate-mcp-bundle": {
+      "eventTitle": "Generate Plug-and-Play MCP Client Bundle",
+      "eventDescription": "Exports ready-to-paste Claude Code / Cursor mcpServers JSON, stdio server snippet, and compressed tool manifests.",
+      "eventPriceUsd": 0.006
+    }
+  }
+}
